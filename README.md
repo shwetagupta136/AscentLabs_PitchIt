@@ -55,41 +55,4 @@ AscentLabs_PitchIt/
 ├── style.css
 └── README.md
 ```
-How to Run Locally
-Clone the repository:
-    ``` bash
-    git clone https://github.com/shwetagupta136/AscentLabs_PitchIt.git
-    ```
-Open the project folder:
-    ``` bash
-    cd AscentLabs_PitchIt
-    ```
-Open `index.html` in a web browser.
-Alternatively, open the folder in Visual Studio Code and use the
-Live Server extension.
-No build tools or package installation are required.
-Deployment
-The website is hosted using GitHub Pages.
-Visit the deployed project:
-https://shwetagupta136.github.io/AscentLabs_PitchIt/
-What I Learned
-Through this project, I practised:
-Structuring a multi-section landing page using semantic HTML.
-Creating layouts with CSS Flexbox and Grid.
-Applying responsive design principles for smaller screens.
-Building a consistent visual style using typography, colour,
-spacing, and hierarchy.
-Adding smooth scrolling, hover interactions, and CSS animations.
-Publishing a static website using GitHub Pages.
-Project Details
-Assignment: Ascent Labs -- Level 1, Task 1: Pitch It
-Project: PULSEKEY -- Personal Focus Companion
-Project Type: Frontend landing-page prototype
-Author: Shweta Gupta
-Note
-PULSEKEY is a fictional product concept created for this assignment. The
-pricing plans and customer testimonials are illustrative and are
-included for presentation purposes; they do not represent actual sales
-or verified customer reviews.
----
 PULSEKEY -- Focus starts with a single turn.
